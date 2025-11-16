@@ -12,6 +12,8 @@ import hashlib
 from datetime import datetime
 
 
+
+
 class Logcluster:
     def __init__(self, logTemplate='', logIDL=None):
         self.logTemplate = logTemplate
